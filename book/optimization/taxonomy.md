@@ -23,7 +23,7 @@ The name is self-explanatory for the difference between these two types of varia
 Imagine we have a problem to find the optimal wind turbine (WT) farm. In this problem, we have two decision variables:
 
 * $n$, the number os WTs ($10\leq n\leq 50$)
-* $d$, the closest distance between two WTs ($15\leq n\leq 100$)
+* $d$, the closest distance between two WTs ($15\leq d\leq 100$)
 
 We can clearly see that $n$ is a discrete variable and $d$ is a continuous variable!
 
